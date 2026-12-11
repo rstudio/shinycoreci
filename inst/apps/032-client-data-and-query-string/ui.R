@@ -17,6 +17,10 @@ parsed_url_singleton <- singleton(
   h3("Parsed URL query string")
 )
 
+expected_singleton <- htmltools::takeSingletons(
+  parsed_url_singleton
+)$singletons
+
 fluidPage(
   titlePanel("Client data and query string example"),
 
@@ -45,7 +49,7 @@ fluidPage(
     )
   ),
 
-  shinyjster::shinyjster_js("
+  shinyjster::shinyjster_js(paste0("
     var jst = jster();
     jst.add(Jster.shiny.waitUntilStable);
     jst.add(Jster.shiny.updateHref(window.location.href + '&test=%28fan%C3%A7y%21%29#hashVal'));
@@ -77,7 +81,7 @@ fluidPage(
 
       is_equal('queryText', 'shinyjster=1, test=(fançy!)');
 
-      is_equal('singletons', 'cd08188abc278d3fb2fee5b96fbff85056b59085');
+      is_equal('singletons', '", expected_singleton, "');
 
       //// not testing due to inconsistent value
       // is_equal('pixelratio', '2.5');
@@ -92,5 +96,5 @@ fluidPage(
     })
 
     jst.test();
-  ")
+  "))
 )

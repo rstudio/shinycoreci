@@ -29,7 +29,7 @@ apps_deps_map <- list(
   `025-loop-ui` = c("shiny", "shinyjster", "shinytest2"),
   `026-shiny-inline` = c("rmarkdown", "shiny", "shinytest2"),
   `027-absolutely-positioned-panels` = c("markdown", "shiny", "shinytest2"),
-  `032-client-data-and-query-string` = c("shiny", "shinyjster", "shinytest2"),
+  `032-client-data-and-query-string` = c("htmltools", "shiny", "shinyjster", "shinytest2"),
   `033-conditionalpanel-demo` = c("shiny", "shinytest2"),
   `037-date-and-date-range` = c("shiny", "shinytest2"),
   `039-download-file` = c("shiny", "shinytest2"),
