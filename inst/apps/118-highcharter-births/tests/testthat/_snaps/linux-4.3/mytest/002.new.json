@@ -1,0 +1,20 @@
+{
+  "input": {
+    "plot_type": "column",
+    "theme": "fivethirtyeight",
+    "year": [
+      1997,
+      2005
+    ]
+  },
+  "output": {
+    "hcontainer": {
+      "message": "could not find function \"hc_theme_538\"",
+      "call": "hc_theme_538()",
+      "type": null
+    }
+  },
+  "export": {
+
+  }
+}
