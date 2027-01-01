@@ -1,0 +1,142 @@
+{
+  "input": {
+    "plot_type": "scatter",
+    "theme": "No theme",
+    "year": [
+      1994,
+      2014
+    ]
+  },
+  "output": {
+    "hcontainer": {
+      "x": {
+        "hc_opts": {
+          "chart": {
+            "reflow": true
+          },
+          "title": {
+            "text": "The Friday the 13th effect",
+            "style": {
+              "fontWeight": "bold"
+            }
+          },
+          "yAxis": {
+            "title": {
+              "text": "Difference, in ppt"
+            },
+            "allowDecimals": false
+          },
+          "credits": {
+            "enabled": true,
+            "text": "Sources: CDC/NCHS, SOCIAL SECURITY ADMINISTRATION",
+            "style": {
+              "fontSize": "10px"
+            }
+          },
+          "exporting": {
+            "enabled": false
+          },
+          "boost": {
+            "enabled": false
+          },
+          "plotOptions": {
+            "series": {
+              "label": {
+                "enabled": false
+              },
+              "turboThreshold": 0.0
+            },
+            "treemap": {
+              "layoutAlgorithm": "squarified",
+              "levels": [
+                {
+                  "level": 1,
+                  "colorByPoint": true
+                }
+              ]
+            },
+            "sunburst": {
+              "levels": [
+                {
+                  "level": 1,
+                  "colorByPoint": true
+                }
+              ]
+            }
+          },
+          "series": [
+            {
+              "data": [
+                -1.944,
+                -2.096,
+                -2.884,
+                -3.337,
+                -6.383,
+                -0.671,
+                -1.006
+              ],
+              "type": "scatter",
+              "name": "Difference, in ppt",
+              "showInLegend": false
+            }
+          ],
+          "xAxis": {
+            "categories": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "tickmarkPlacement": "on",
+            "opposite": true
+          },
+          "subtitle": {
+            "text": "Difference in the share of U.S. births on 13th\n                               of each month from the average of births on the 6th\n                               and the 20th, 1994  -  2014"
+          },
+          "tooltip": {
+            "valueDecimals": 4.0,
+            "pointFormat": "Day: {point.x} <br> Diff: {point.y}"
+          }
+        },
+        "theme": {
+          "chart": {
+            "backgroundColor": "transparent"
+          },
+          "colors": [
+            "#7cb5ec",
+            "#434348",
+            "#90ed7d",
+            "#f7a35c",
+            "#8085e9",
+            "#f15c80",
+            "#e4d354",
+            "#2b908f",
+            "#f45b5b",
+            "#91e8e1"
+          ]
+        },
+        "conf_opts": {
+          "lang": {
+            "locale": "en"
+          }
+        },
+        "type": "chart"
+      },
+      "evals": [
+
+      ],
+      "jsHooks": [
+
+      ],
+      "deps": [
+
+      ]
+    }
+  },
+  "export": {
+
+  }
+}
